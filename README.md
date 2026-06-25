@@ -17,25 +17,12 @@ A stunning resume builder with real-time preview, 4 templates, 6 color schemes, 
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/resume-builder.git
+git clone https://github.com/Manoha-r/Resume-Builder.git
 cd resume-builder
 npm install
 ```
 
-### 2. Configure environment
-
-```bash
-cp .env.example .env
-```
-
-Edit `.env` and fill in:
-
-```env
-REACT_APP_AUTHOR_NAME=Your Full Name
-REACT_APP_AUTHOR_EMAIL=your@email.com
-```
-
-### 3. Run locally
+### 2. Run locally
 
 ```bash
 npm start
@@ -43,43 +30,17 @@ npm start
 
 Opens at http://localhost:3000
 
-### 4. Build for production
+### 3. Build for production
 
 ```bash
 npm run build
 ```
-
-## 🌐 Deploy to Vercel (Free)
-
-### Option A: Vercel CLI
-
-```bash
-npm install -g vercel
-vercel
-```
-
-### Option B: GitHub + Vercel Dashboard
-
-1. Push to GitHub
-2. Go to https://vercel.com → New Project → Import your repo
-3. Set environment variables in Vercel dashboard:
-   - `REACT_APP_AUTHOR_NAME`
-   - `REACT_APP_AUTHOR_EMAIL`
-4. Deploy!
-
-## 🔑 Environment Variables
-
-| Variable | Description | Required |
-|---|---|---|
-| `REACT_APP_AUTHOR_NAME` | Your name shown in footer | Recommended |
-| `REACT_APP_AUTHOR_EMAIL` | Your email shown in footer | Recommended |
 
 ## 🛠 Tech Stack
 
 - **React 18** — UI framework
 - **html2canvas + jsPDF** — PDF generation
 - **CSS Variables** — dynamic theming
-- **Vercel** — deployment
 
 ## 📋 Project Structure
 
@@ -91,9 +52,9 @@ src/
 └── components/
     ├── Header.js/css   # Top nav, download, share
     ├── Sidebar.js      # Section nav, template/color picker
-    ├── ResumeForm.js/css # All form sections with AI buttons
+    ├── ResumeForm.js/css # All form sections
     ├── ResumePreview.js/css # 4 resume templates
-    ├── Footer.js/css   # Author info + Digital Heroes button
+    ├── Footer.js/css   # Author info
     └── Toast.js/css    # Notification system
 ```
 
